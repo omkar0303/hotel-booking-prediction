@@ -1,0 +1,66 @@
+2026-06-12 00:48:38.838 Uvicorn server started on 127.0.0.1:8501
+2026-06-12 00:49:48.351 127.0.0.1:58592 - "GET / HTTP/1.1" 200
+2026-06-12 00:49:48.450 127.0.0.1:58592 - "GET /static/media/SourceSansVF-Upright.ttf.BsWL4Kly.woff2 HTTP/1.1" 200
+2026-06-12 00:49:48.453 127.0.0.1:56667 - "GET /static/css/index.M0-f_CLq.css HTTP/1.1" 200
+2026-06-12 00:49:48.456 127.0.0.1:49378 - "GET /static/js/index.dkY5s53S.js HTTP/1.1" 200
+2026-06-12 00:49:49.667 127.0.0.1:49378 - "GET /_stcore/health HTTP/1.1" 200
+2026-06-12 00:49:49.676 127.0.0.1:58592 - "GET /_stcore/host-config HTTP/1.1" 200
+2026-06-12 00:49:49.699 127.0.0.1:49378 - "GET /favicon.png HTTP/1.1" 200
+2026-06-12 00:49:49.713 127.0.0.1:60209 - "WebSocket /_stcore/stream" [accepted]
+2026-06-12 00:49:49.714 connection open
+2026-06-12 00:49:53.197 127.0.0.1:49378 - "GET /static/js/Selectbox.BVJhx6w-.js HTTP/1.1" 200
+2026-06-12 00:49:53.199 127.0.0.1:58592 - "GET /static/js/useBasicWidgetState.C674_qFj.js HTTP/1.1" 200
+2026-06-12 00:49:53.204 127.0.0.1:56667 - "GET /static/js/NumberInput.C2RC3TUO.js HTTP/1.1" 200
+2026-06-12 00:49:53.208 127.0.0.1:59166 - "GET /static/js/InputInstructions.CdXeHGKW.js HTTP/1.1" 200
+2026-06-12 00:49:53.210 127.0.0.1:57358 - "GET /static/js/sprintfjs.BfFpychH.js HTTP/1.1" 200
+2026-06-12 00:49:53.211 127.0.0.1:60360 - "GET /static/js/input.Dbu0xBeW.js HTTP/1.1" 200
+2026-06-12 00:49:53.244 127.0.0.1:49378 - "GET /static/js/base-input.Bg_42oFt.js HTTP/1.1" 200
+2026-06-12 00:49:53.246 127.0.0.1:58592 - "GET /static/js/FormSubmitContent.CncrHuwk.js HTTP/1.1" 200
+2026-06-12 00:49:53.254 127.0.0.1:59166 - "GET /static/js/iconPosition.CY47f4C7.js HTTP/1.1" 200
+2026-06-12 00:49:53.285 127.0.0.1:59166 - "GET /static/media/SourceCodeVF-Upright.ttf.BjWn63N-.woff2 HTTP/1.1" 200
+2026-06-12 00:49:56.560 127.0.0.1:60361 - "GET / HTTP/1.1" 200
+2026-06-12 00:53:23.693 127.0.0.1:63986 - "GET / HTTP/1.1" 200
+2026-06-12 00:53:41.760 127.0.0.1:65464 - "GET / HTTP/1.1" 304
+2026-06-12 00:53:42.133 127.0.0.1:65464 - "GET /_stcore/health HTTP/1.1" 200
+2026-06-12 00:53:42.146 127.0.0.1:62011 - "GET /_stcore/host-config HTTP/1.1" 200
+2026-06-12 00:53:42.236 127.0.0.1:65238 - "WebSocket /_stcore/stream" [accepted]
+2026-06-12 00:53:42.238 connection open
+2026-06-12 00:54:51.529 127.0.0.1:62111 - "GET / HTTP/1.1" 200
+2026-06-12 00:57:18.579 103.185.10.201:0 - "GET / HTTP/1.1" 200
+2026-06-12 00:58:29.748 103.185.10.201:0 - "GET / HTTP/1.1" 200
+2026-06-12 00:58:32.353 103.185.10.201:0 - "GET / HTTP/1.1" 200
+2026-06-12 00:58:40.663 103.185.10.201:0 - "GET / HTTP/1.1" 200
+2026-06-12 00:58:40.766 103.185.10.201:0 - "GET /static/css/index.M0-f_CLq.css HTTP/1.1" 200
+2026-06-12 00:58:40.814 103.185.10.201:0 - "GET /static/js/index.dkY5s53S.js HTTP/1.1" 200
+2026-06-12 00:58:40.859 103.185.10.201:0 - "GET /static/media/SourceSansVF-Upright.ttf.BsWL4Kly.woff2 HTTP/1.1" 200
+2026-06-12 00:58:47.342 103.185.10.201:0 - "GET /_stcore/host-config HTTP/1.1" 200
+2026-06-12 00:58:47.358 103.185.10.201:0 - "GET /_stcore/health HTTP/1.1" 200
+2026-06-12 00:58:47.369 103.185.10.201:0 - "GET /favicon.png HTTP/1.1" 200
+2026-06-12 00:58:47.867 103.185.10.201:0 - "WebSocket /_stcore/stream" [accepted]
+2026-06-12 00:58:47.868 connection open
+2026-06-12 00:58:50.006 103.185.10.201:0 - "GET /static/js/InputInstructions.CdXeHGKW.js HTTP/1.1" 200
+2026-06-12 00:58:50.007 103.185.10.201:0 - "GET /static/js/Selectbox.BVJhx6w-.js HTTP/1.1" 200
+2026-06-12 00:58:50.008 103.185.10.201:0 - "GET /static/js/useBasicWidgetState.C674_qFj.js HTTP/1.1" 200
+2026-06-12 00:58:50.017 103.185.10.201:0 - "GET /static/js/NumberInput.C2RC3TUO.js HTTP/1.1" 200
+2026-06-12 00:58:50.017 103.185.10.201:0 - "GET /static/js/base-input.Bg_42oFt.js HTTP/1.1" 200
+2026-06-12 00:58:50.018 103.185.10.201:0 - "GET /static/js/input.Dbu0xBeW.js HTTP/1.1" 200
+2026-06-12 00:58:50.019 103.185.10.201:0 - "GET /static/js/sprintfjs.BfFpychH.js HTTP/1.1" 200
+2026-06-12 00:58:50.030 103.185.10.201:0 - "GET /static/js/iconPosition.CY47f4C7.js HTTP/1.1" 200
+2026-06-12 00:58:50.031 103.185.10.201:0 - "GET /static/js/FormSubmitContent.CncrHuwk.js HTTP/1.1" 200
+2026-06-12 00:58:50.421 103.185.10.201:0 - "GET /static/media/SourceCodeVF-Upright.ttf.BjWn63N-.woff2 HTTP/1.1" 200
+Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-06-12 01:05:50.450 127.0.0.1:56323 - "GET / HTTP/1.1" 304
+2026-06-12 01:05:50.772 127.0.0.1:56323 - "GET /_stcore/health HTTP/1.1" 200
+2026-06-12 01:05:50.785 127.0.0.1:49670 - "GET /_stcore/host-config HTTP/1.1" 200
+2026-06-12 01:05:50.829 127.0.0.1:56998 - "WebSocket /_stcore/stream" [accepted]
+2026-06-12 01:05:50.830 connection open
+2026-06-12 01:11:38.228 127.0.0.1:61441 - "GET /static/media/MaterialSymbols-Rounded.WDh_BksD.woff2 HTTP/1.1" 200

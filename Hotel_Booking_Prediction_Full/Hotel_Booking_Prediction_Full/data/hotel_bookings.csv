@@ -1,0 +1,501 @@
+hotel,lead_time,arrival_date_month,stays_in_weekend_nights,stays_in_week_nights,adults,children,babies,meal,market_segment,distribution_channel,reserved_room_type,deposit_type,customer_type,adr,required_car_parking_spaces,total_of_special_requests,is_canceled
+Resort Hotel,41,October,2,8,3,2,0,FB,Offline TA/TO,Direct,G,Non Refund,Transient,111.15,0,3,0
+City Hotel,237,September,1,1,1,2,1,SC,Online TA,Direct,B,Refundable,Group,160.28,0,5,0
+City Hotel,351,July,0,4,3,2,0,BB,Groups,TA/TO,A,Non Refund,Transient-Party,105.36,1,4,0
+Resort Hotel,316,November,1,5,1,2,0,FB,Offline TA/TO,Corporate,F,Non Refund,Transient-Party,99.81,0,5,1
+Resort Hotel,100,February,2,8,1,2,0,SC,Direct,Corporate,D,Non Refund,Contract,152.89,0,2,1
+City Hotel,165,December,0,2,1,1,1,SC,Corporate,Corporate,F,No Deposit,Contract,60.97,1,1,0
+Resort Hotel,193,November,3,4,2,1,1,FB,Corporate,TA/TO,A,No Deposit,Group,231.65,1,3,0
+City Hotel,90,July,1,2,2,1,1,HB,Online TA,Corporate,A,Refundable,Contract,121.89,0,4,0
+Resort Hotel,98,September,3,8,2,1,0,BB,Corporate,Corporate,D,No Deposit,Transient-Party,122.14,0,5,0
+Resort Hotel,86,July,2,6,1,2,0,BB,Groups,Direct,G,No Deposit,Transient,128.63,1,4,0
+City Hotel,363,April,1,5,1,1,1,FB,Corporate,Corporate,C,Non Refund,Contract,189.47,0,4,1
+City Hotel,272,October,0,4,3,1,1,SC,Online TA,Direct,F,Refundable,Group,140.66,1,3,0
+City Hotel,306,March,2,2,3,0,0,HB,Direct,TA/TO,G,Non Refund,Transient,32.77,1,1,0
+City Hotel,298,April,1,9,3,2,0,FB,Groups,Corporate,G,Non Refund,Transient,168.16,0,2,0
+City Hotel,350,July,0,6,1,1,0,FB,Groups,TA/TO,D,Non Refund,Group,89.66,1,2,0
+City Hotel,38,November,3,3,3,1,1,BB,Offline TA/TO,Corporate,E,No Deposit,Contract,109.82,0,4,0
+City Hotel,321,May,1,4,3,1,0,FB,Corporate,Direct,D,No Deposit,Contract,47.43,1,3,0
+Resort Hotel,24,June,0,7,2,0,1,BB,Direct,TA/TO,E,No Deposit,Transient-Party,128.68,0,4,0
+City Hotel,173,January,1,7,1,1,1,BB,Offline TA/TO,Corporate,D,Refundable,Transient,75.69,0,0,1
+Resort Hotel,216,February,1,5,3,2,1,HB,Online TA,TA/TO,D,Refundable,Transient,109.51,1,4,0
+City Hotel,130,January,3,3,2,1,1,BB,Groups,Corporate,D,No Deposit,Transient,92.22,1,3,0
+Resort Hotel,53,January,2,6,1,0,0,BB,Offline TA/TO,TA/TO,E,No Deposit,Transient,191.63,0,5,0
+Resort Hotel,70,November,0,6,1,1,1,HB,Online TA,Corporate,F,No Deposit,Transient,194.2,1,2,0
+City Hotel,301,November,0,6,2,0,0,FB,Groups,TA/TO,G,Refundable,Transient-Party,107.09,0,2,1
+City Hotel,116,October,2,1,1,1,0,FB,Groups,Corporate,E,Non Refund,Contract,107.88,0,0,1
+City Hotel,113,January,0,5,1,1,0,BB,Online TA,Direct,A,Refundable,Transient,88.2,0,4,1
+Resort Hotel,337,January,1,6,2,0,0,BB,Direct,Direct,E,Non Refund,Transient,154.77,0,4,0
+City Hotel,52,April,0,9,3,2,0,FB,Direct,Direct,C,Refundable,Contract,90.2,1,5,0
+City Hotel,334,July,0,5,1,0,0,HB,Online TA,Corporate,A,Non Refund,Group,86.04,1,0,1
+Resort Hotel,336,May,3,4,2,2,0,FB,Online TA,Direct,A,No Deposit,Contract,149.04,1,1,1
+Resort Hotel,218,June,0,6,3,2,0,HB,Direct,Direct,E,Refundable,Transient,80.78,0,5,1
+Resort Hotel,60,March,0,2,3,0,0,HB,Direct,Corporate,G,Refundable,Transient,103.3,1,0,1
+Resort Hotel,56,September,3,1,3,1,0,FB,Offline TA/TO,TA/TO,D,Refundable,Contract,33.84,0,3,0
+City Hotel,103,April,0,7,1,0,1,FB,Offline TA/TO,Direct,D,Refundable,Transient,136.69,1,2,0
+City Hotel,210,January,3,9,3,0,0,FB,Direct,Direct,A,No Deposit,Group,192.34,1,5,0
+Resort Hotel,56,September,0,8,3,2,0,BB,Online TA,Direct,E,No Deposit,Group,137.46,1,5,0
+City Hotel,166,November,0,6,1,2,0,HB,Direct,Corporate,A,Non Refund,Contract,170.78,1,5,0
+City Hotel,42,January,0,1,2,0,0,HB,Offline TA/TO,TA/TO,F,No Deposit,Group,66.93,0,1,1
+Resort Hotel,197,June,2,9,2,0,1,FB,Groups,Corporate,F,Non Refund,Contract,115.63,1,3,0
+City Hotel,7,October,2,5,2,0,1,FB,Groups,Direct,G,No Deposit,Transient,62.56,1,4,0
+Resort Hotel,258,September,1,3,1,1,1,FB,Online TA,TA/TO,B,Non Refund,Group,94.75,0,5,1
+City Hotel,20,November,0,9,3,0,1,HB,Offline TA/TO,Direct,B,Non Refund,Group,139.75,1,0,0
+City Hotel,71,May,0,7,3,0,0,SC,Groups,TA/TO,C,Non Refund,Contract,109.58,0,5,1
+Resort Hotel,63,May,2,7,2,1,1,BB,Offline TA/TO,TA/TO,F,Refundable,Transient-Party,41.43,0,2,0
+Resort Hotel,303,September,0,3,3,0,0,FB,Online TA,Corporate,B,Non Refund,Transient,45.82,1,0,1
+City Hotel,19,February,2,9,2,2,1,BB,Offline TA/TO,TA/TO,G,Non Refund,Transient-Party,42.85,1,3,0
+Resort Hotel,156,March,2,5,3,2,0,FB,Online TA,Corporate,B,No Deposit,Transient-Party,127.12,0,4,0
+City Hotel,215,August,3,5,2,2,1,BB,Groups,TA/TO,A,Non Refund,Transient-Party,197.88,1,0,1
+City Hotel,188,September,1,7,2,0,0,FB,Online TA,Direct,B,No Deposit,Transient-Party,166.31,1,0,1
+City Hotel,248,February,0,6,1,2,1,FB,Groups,Corporate,F,No Deposit,Transient-Party,25.0,0,5,0
+City Hotel,293,July,1,2,2,2,0,FB,Direct,TA/TO,E,Non Refund,Transient-Party,168.95,0,5,0
+Resort Hotel,143,May,3,3,1,0,1,FB,Direct,Direct,C,No Deposit,Group,147.14,0,0,1
+Resort Hotel,302,July,2,4,1,2,1,SC,Direct,Corporate,E,Non Refund,Transient,35.46,1,5,0
+Resort Hotel,116,December,2,9,1,1,1,SC,Online TA,Corporate,E,No Deposit,Contract,91.36,0,5,0
+Resort Hotel,359,January,1,7,3,2,0,BB,Offline TA/TO,Direct,D,Refundable,Contract,154.3,1,5,0
+Resort Hotel,184,December,0,4,1,1,0,FB,Corporate,Corporate,D,Refundable,Transient-Party,129.77,1,1,0
+City Hotel,268,June,3,7,3,2,1,SC,Direct,Corporate,A,No Deposit,Transient,46.09,1,3,0
+Resort Hotel,319,October,3,7,3,0,0,HB,Groups,Corporate,B,Non Refund,Contract,132.48,0,5,1
+City Hotel,289,June,3,4,1,1,0,BB,Offline TA/TO,Direct,D,Non Refund,Group,25.0,0,5,0
+City Hotel,310,April,3,4,2,0,0,HB,Offline TA/TO,TA/TO,A,Non Refund,Transient,94.97,1,3,0
+City Hotel,195,October,1,9,2,0,0,BB,Online TA,TA/TO,D,Non Refund,Transient-Party,156.21,1,1,1
+City Hotel,15,September,1,6,2,0,0,BB,Online TA,TA/TO,A,Refundable,Transient-Party,105.83,0,0,0
+Resort Hotel,179,February,0,2,3,1,0,HB,Direct,TA/TO,F,Non Refund,Contract,82.55,1,1,1
+City Hotel,66,September,3,7,2,0,1,HB,Direct,TA/TO,A,No Deposit,Transient,145.02,1,0,0
+Resort Hotel,324,October,2,6,2,2,1,SC,Groups,TA/TO,A,Non Refund,Transient,148.86,1,1,0
+Resort Hotel,86,May,1,5,2,1,0,FB,Corporate,Corporate,E,No Deposit,Contract,163.95,0,0,1
+City Hotel,83,December,3,7,3,2,0,SC,Offline TA/TO,TA/TO,B,Non Refund,Transient,144.35,1,4,0
+Resort Hotel,91,August,2,9,2,2,0,FB,Offline TA/TO,Direct,C,No Deposit,Transient,153.66,1,3,0
+Resort Hotel,234,May,3,3,2,0,1,HB,Corporate,Direct,C,No Deposit,Transient,137.98,1,3,0
+Resort Hotel,208,January,3,4,3,0,0,BB,Corporate,Corporate,B,Refundable,Transient,116.95,0,4,1
+City Hotel,346,September,0,2,3,1,1,BB,Offline TA/TO,Corporate,F,No Deposit,Group,109.03,1,2,0
+Resort Hotel,151,March,1,6,3,1,1,SC,Direct,TA/TO,E,Refundable,Transient-Party,94.32,0,2,0
+Resort Hotel,103,October,2,4,3,0,1,SC,Online TA,Direct,B,Refundable,Transient,50.44,1,1,0
+Resort Hotel,17,July,3,4,2,2,0,SC,Groups,Corporate,E,Non Refund,Transient-Party,62.01,0,2,0
+City Hotel,2,June,0,7,3,1,1,FB,Offline TA/TO,Direct,E,Refundable,Transient,92.31,0,1,0
+Resort Hotel,136,February,1,4,1,2,1,BB,Offline TA/TO,TA/TO,D,No Deposit,Contract,115.87,0,3,0
+Resort Hotel,337,September,2,5,1,0,1,SC,Direct,Direct,E,No Deposit,Transient,169.84,0,5,0
+Resort Hotel,191,February,3,4,2,2,1,HB,Direct,Direct,G,No Deposit,Transient,103.12,0,3,0
+City Hotel,326,June,0,3,3,0,1,BB,Corporate,Corporate,D,Non Refund,Transient,150.16,0,1,1
+City Hotel,37,November,2,2,2,1,0,SC,Corporate,TA/TO,C,Non Refund,Contract,153.57,1,4,0
+City Hotel,34,December,1,8,2,1,1,SC,Direct,Direct,D,Refundable,Contract,94.58,0,4,0
+Resort Hotel,304,December,0,1,2,2,1,FB,Groups,TA/TO,F,Non Refund,Contract,131.76,1,2,1
+Resort Hotel,38,December,2,3,1,0,0,SC,Direct,Direct,E,No Deposit,Transient-Party,94.04,0,1,0
+City Hotel,18,July,1,7,2,0,0,SC,Offline TA/TO,TA/TO,A,Refundable,Transient-Party,164.5,1,4,0
+City Hotel,147,March,2,2,2,1,1,HB,Online TA,TA/TO,D,Refundable,Transient-Party,133.61,0,1,1
+City Hotel,337,November,1,6,2,1,0,HB,Offline TA/TO,TA/TO,F,Refundable,Transient-Party,51.43,1,5,0
+Resort Hotel,251,October,3,7,2,0,0,FB,Corporate,Corporate,B,Non Refund,Transient-Party,112.27,0,1,1
+Resort Hotel,36,December,0,6,1,0,1,SC,Corporate,Direct,G,Non Refund,Contract,179.17,0,2,1
+City Hotel,305,August,3,3,3,0,1,SC,Offline TA/TO,Direct,F,Non Refund,Transient,96.84,1,4,0
+City Hotel,307,February,0,1,2,1,1,SC,Corporate,TA/TO,F,Refundable,Contract,125.15,1,0,0
+Resort Hotel,292,July,2,8,1,1,0,HB,Offline TA/TO,Corporate,A,No Deposit,Transient,129.56,0,1,0
+City Hotel,329,June,1,3,2,1,0,BB,Direct,TA/TO,E,Refundable,Group,58.35,1,0,0
+City Hotel,87,November,1,8,2,2,1,FB,Direct,Direct,D,No Deposit,Contract,127.98,0,2,0
+Resort Hotel,357,May,0,2,1,0,1,FB,Offline TA/TO,Corporate,E,Non Refund,Group,42.28,0,3,0
+City Hotel,117,April,2,2,1,2,0,SC,Offline TA/TO,TA/TO,F,No Deposit,Group,76.85,0,1,0
+Resort Hotel,292,January,0,8,1,2,0,HB,Direct,Direct,C,Non Refund,Contract,153.41,1,2,0
+Resort Hotel,211,November,2,9,2,0,0,HB,Groups,TA/TO,D,Refundable,Group,121.05,0,4,0
+City Hotel,284,October,2,8,3,0,1,BB,Direct,Direct,E,Refundable,Contract,91.3,0,5,1
+City Hotel,229,January,3,7,3,0,0,SC,Groups,Corporate,F,Refundable,Transient,125.09,0,0,1
+Resort Hotel,234,June,2,3,2,0,1,FB,Offline TA/TO,Direct,F,No Deposit,Transient,102.3,1,3,0
+City Hotel,224,June,1,9,3,1,0,BB,Groups,TA/TO,C,No Deposit,Transient,105.57,0,0,0
+Resort Hotel,284,June,2,7,1,0,1,SC,Groups,TA/TO,G,Refundable,Group,134.56,1,3,0
+City Hotel,269,December,3,2,3,0,0,BB,Corporate,Direct,A,Non Refund,Contract,72.27,1,5,0
+Resort Hotel,49,February,1,2,2,1,1,BB,Offline TA/TO,TA/TO,D,No Deposit,Contract,106.82,1,4,0
+City Hotel,301,April,0,8,3,2,1,BB,Corporate,Direct,E,Refundable,Contract,90.95,1,1,0
+City Hotel,195,March,3,3,3,0,0,FB,Online TA,TA/TO,A,Non Refund,Contract,33.65,0,1,1
+City Hotel,117,March,0,7,2,2,0,BB,Corporate,Corporate,D,No Deposit,Group,63.58,0,4,0
+City Hotel,187,November,2,2,1,1,1,SC,Online TA,Corporate,E,Refundable,Group,175.57,1,4,0
+Resort Hotel,352,December,0,3,2,2,1,HB,Groups,Direct,E,Non Refund,Transient,122.31,0,1,1
+City Hotel,313,January,0,3,3,0,1,FB,Online TA,Direct,A,Non Refund,Transient-Party,45.44,0,0,1
+Resort Hotel,304,August,3,3,3,1,1,BB,Direct,TA/TO,B,Refundable,Contract,35.68,0,2,1
+City Hotel,168,March,0,7,3,2,1,FB,Corporate,Corporate,B,Non Refund,Transient,99.95,1,3,0
+City Hotel,286,March,2,9,1,0,1,BB,Offline TA/TO,Corporate,E,Non Refund,Group,175.25,1,2,0
+Resort Hotel,140,April,2,9,2,2,0,SC,Online TA,Direct,C,Non Refund,Transient,96.6,0,5,0
+City Hotel,250,March,0,7,1,1,1,FB,Online TA,Direct,E,No Deposit,Transient,163.81,1,4,1
+City Hotel,233,June,0,2,3,1,0,FB,Online TA,Direct,F,No Deposit,Transient,120.84,1,4,0
+Resort Hotel,91,December,3,9,3,1,0,BB,Corporate,Direct,F,Refundable,Contract,126.21,1,0,0
+Resort Hotel,97,August,2,5,1,1,0,BB,Online TA,TA/TO,B,No Deposit,Transient-Party,44.89,1,5,0
+Resort Hotel,22,September,0,5,2,0,0,BB,Offline TA/TO,Corporate,G,Non Refund,Contract,147.19,1,4,0
+Resort Hotel,51,June,3,7,3,2,0,BB,Groups,Direct,B,No Deposit,Transient,89.93,0,2,1
+Resort Hotel,158,January,1,7,3,1,1,HB,Offline TA/TO,Corporate,A,No Deposit,Transient,143.84,1,3,0
+City Hotel,174,February,0,9,2,2,0,SC,Groups,TA/TO,A,Non Refund,Group,68.36,0,4,1
+City Hotel,60,April,3,6,1,1,0,SC,Groups,TA/TO,B,Refundable,Group,112.97,0,5,0
+Resort Hotel,152,March,0,6,3,1,0,FB,Direct,Corporate,G,Non Refund,Group,120.84,1,3,0
+City Hotel,220,November,2,7,3,1,1,SC,Corporate,Direct,B,No Deposit,Transient-Party,98.07,1,0,0
+City Hotel,84,November,3,3,2,2,1,HB,Corporate,Corporate,E,No Deposit,Transient-Party,123.2,0,3,1
+Resort Hotel,123,November,2,3,3,2,1,BB,Direct,Direct,C,No Deposit,Group,93.01,1,4,0
+City Hotel,134,August,2,6,1,2,0,BB,Direct,TA/TO,A,Refundable,Transient-Party,75.79,0,0,0
+City Hotel,184,July,1,1,2,1,1,HB,Offline TA/TO,Corporate,D,No Deposit,Contract,177.25,0,4,1
+City Hotel,133,August,0,3,1,2,1,FB,Corporate,TA/TO,A,Non Refund,Contract,152.2,0,1,1
+City Hotel,268,May,2,7,3,1,0,BB,Direct,Direct,D,No Deposit,Contract,70.76,1,5,0
+City Hotel,119,September,3,9,3,1,1,SC,Corporate,TA/TO,D,Non Refund,Transient,130.58,0,3,1
+Resort Hotel,158,October,0,5,3,2,0,HB,Corporate,TA/TO,D,Refundable,Transient,71.58,0,1,1
+City Hotel,138,October,3,4,2,0,1,HB,Direct,Direct,B,Non Refund,Transient-Party,51.69,1,0,1
+City Hotel,66,August,1,4,1,2,1,SC,Direct,Corporate,F,Non Refund,Group,151.52,0,0,1
+Resort Hotel,250,January,2,7,1,0,0,SC,Offline TA/TO,Direct,E,No Deposit,Transient,28.32,1,4,0
+City Hotel,85,September,0,5,2,1,1,SC,Groups,TA/TO,B,No Deposit,Transient,146.71,0,2,0
+Resort Hotel,108,May,2,1,3,1,0,FB,Online TA,TA/TO,D,Refundable,Transient,93.63,0,5,1
+Resort Hotel,289,September,0,5,1,1,0,SC,Offline TA/TO,Direct,A,No Deposit,Group,95.48,1,1,0
+Resort Hotel,346,July,1,4,3,1,1,HB,Groups,Corporate,G,Non Refund,Contract,123.44,0,5,1
+City Hotel,244,November,2,7,1,1,1,HB,Groups,TA/TO,F,No Deposit,Contract,131.15,0,5,0
+Resort Hotel,334,May,0,8,2,1,1,SC,Direct,Direct,C,No Deposit,Transient,67.81,0,0,0
+Resort Hotel,311,December,1,9,1,1,1,BB,Groups,TA/TO,E,Non Refund,Group,137.3,0,3,1
+Resort Hotel,175,November,2,6,2,1,0,FB,Direct,TA/TO,E,Refundable,Contract,110.1,0,5,1
+City Hotel,281,April,0,4,2,2,1,BB,Direct,TA/TO,E,No Deposit,Group,48.48,0,1,1
+City Hotel,119,June,1,4,1,1,1,FB,Online TA,Corporate,A,Refundable,Transient-Party,97.36,1,0,0
+Resort Hotel,168,July,1,2,2,1,1,FB,Offline TA/TO,TA/TO,G,Non Refund,Transient,167.16,0,5,0
+Resort Hotel,195,October,2,9,3,2,1,SC,Direct,Corporate,G,Refundable,Group,180.45,0,2,1
+City Hotel,350,September,3,8,3,2,1,SC,Corporate,TA/TO,G,No Deposit,Transient-Party,137.28,0,0,0
+Resort Hotel,309,November,3,8,1,0,1,FB,Corporate,TA/TO,G,Refundable,Transient-Party,51.43,1,5,0
+City Hotel,178,May,0,3,3,2,0,FB,Corporate,Direct,G,No Deposit,Transient,127.08,1,4,0
+Resort Hotel,238,July,0,3,3,0,0,HB,Groups,TA/TO,F,Refundable,Group,143.29,1,0,0
+City Hotel,73,June,0,8,3,0,0,SC,Corporate,Direct,A,Non Refund,Group,137.66,0,1,1
+Resort Hotel,293,November,2,5,2,2,1,SC,Corporate,Corporate,D,Non Refund,Contract,140.32,1,0,1
+Resort Hotel,201,April,0,7,3,0,1,BB,Direct,Corporate,B,No Deposit,Transient,121.35,0,5,0
+City Hotel,194,August,0,5,2,2,0,BB,Direct,Corporate,B,Non Refund,Group,101.74,1,0,1
+Resort Hotel,279,February,3,4,1,2,1,HB,Direct,Corporate,F,No Deposit,Group,77.62,0,4,0
+City Hotel,231,November,3,6,1,2,1,FB,Online TA,Direct,F,Non Refund,Transient-Party,25.0,0,3,1
+City Hotel,26,May,3,8,3,2,0,BB,Online TA,Direct,D,Refundable,Transient-Party,120.28,1,3,0
+City Hotel,105,May,1,4,1,2,0,BB,Online TA,Corporate,F,No Deposit,Transient,113.37,0,4,0
+City Hotel,64,July,2,8,2,0,1,FB,Groups,TA/TO,A,No Deposit,Transient,130.09,0,5,1
+City Hotel,268,June,2,3,3,2,0,FB,Online TA,Direct,B,No Deposit,Group,44.81,0,0,1
+Resort Hotel,12,November,0,4,1,0,1,HB,Direct,Direct,G,No Deposit,Contract,134.03,1,0,1
+Resort Hotel,73,July,2,9,2,0,1,BB,Corporate,Corporate,D,No Deposit,Contract,197.45,1,0,0
+Resort Hotel,218,July,2,9,1,0,1,HB,Corporate,TA/TO,D,No Deposit,Transient-Party,108.53,1,4,0
+City Hotel,253,February,1,9,2,1,0,HB,Groups,Direct,D,Non Refund,Transient,102.23,1,3,1
+Resort Hotel,183,January,3,3,1,2,1,FB,Corporate,Corporate,B,No Deposit,Transient,118.91,0,0,1
+Resort Hotel,314,May,2,8,3,0,0,BB,Direct,Direct,F,Refundable,Transient,196.46,0,1,1
+Resort Hotel,335,December,2,9,1,2,0,HB,Offline TA/TO,TA/TO,F,Refundable,Contract,58.94,0,3,1
+Resort Hotel,48,December,2,9,3,1,0,HB,Online TA,Direct,E,Refundable,Contract,114.14,0,4,0
+Resort Hotel,347,August,3,1,3,1,0,FB,Direct,TA/TO,C,Non Refund,Transient,69.02,0,2,0
+Resort Hotel,224,August,2,7,3,2,0,FB,Offline TA/TO,TA/TO,E,No Deposit,Contract,80.38,0,5,1
+City Hotel,232,May,1,9,3,1,1,HB,Corporate,Corporate,G,Refundable,Contract,102.77,0,5,0
+City Hotel,34,March,3,7,1,1,0,FB,Groups,TA/TO,E,No Deposit,Transient-Party,165.63,1,4,0
+City Hotel,226,January,2,3,3,2,1,FB,Groups,Direct,D,Non Refund,Transient-Party,186.04,0,2,0
+Resort Hotel,264,May,3,7,2,1,0,FB,Corporate,Direct,B,Non Refund,Group,125.17,1,5,0
+City Hotel,211,April,0,1,3,1,0,FB,Online TA,Direct,D,Refundable,Group,88.05,0,4,1
+Resort Hotel,30,March,1,5,3,0,1,HB,Online TA,TA/TO,C,Non Refund,Contract,217.17,1,3,0
+City Hotel,190,April,3,6,2,0,1,FB,Offline TA/TO,Direct,E,Refundable,Group,85.76,1,2,0
+City Hotel,341,January,2,5,2,0,1,FB,Direct,TA/TO,A,Refundable,Transient-Party,79.3,1,4,0
+City Hotel,264,August,3,7,1,0,1,HB,Corporate,Corporate,B,Non Refund,Transient,25.13,0,3,1
+Resort Hotel,50,December,0,3,1,0,0,FB,Direct,Corporate,F,Refundable,Contract,167.82,0,1,1
+Resort Hotel,350,September,0,6,2,2,0,BB,Offline TA/TO,TA/TO,C,No Deposit,Transient-Party,148.57,1,5,0
+City Hotel,349,June,3,6,3,0,1,SC,Direct,Corporate,D,Refundable,Group,213.8,1,0,0
+Resort Hotel,61,June,1,6,2,1,1,BB,Online TA,Corporate,D,No Deposit,Contract,42.47,0,4,0
+Resort Hotel,292,April,2,3,2,2,0,HB,Offline TA/TO,TA/TO,D,Refundable,Transient,170.62,1,3,0
+Resort Hotel,148,February,1,3,1,2,0,FB,Groups,Corporate,F,Non Refund,Transient,108.16,0,3,1
+Resort Hotel,216,August,1,3,2,1,1,BB,Corporate,Direct,B,Refundable,Transient,141.27,0,0,1
+Resort Hotel,162,July,3,5,2,0,1,BB,Direct,Corporate,F,No Deposit,Transient-Party,30.85,0,2,0
+Resort Hotel,285,January,0,6,3,2,0,SC,Offline TA/TO,Direct,B,Non Refund,Transient-Party,171.06,1,5,0
+City Hotel,363,May,3,4,3,0,0,FB,Direct,Corporate,C,Refundable,Contract,140.39,1,1,0
+City Hotel,290,April,3,4,2,2,1,FB,Direct,Corporate,E,No Deposit,Transient-Party,103.25,0,4,0
+City Hotel,339,March,2,3,3,2,0,HB,Groups,TA/TO,G,No Deposit,Group,134.03,1,5,0
+Resort Hotel,345,September,1,2,2,0,0,BB,Groups,Direct,B,No Deposit,Group,70.55,1,5,0
+City Hotel,32,July,0,6,3,2,0,HB,Offline TA/TO,TA/TO,E,No Deposit,Transient,78.93,0,3,0
+Resort Hotel,92,August,2,8,2,0,1,FB,Groups,TA/TO,A,Non Refund,Transient-Party,84.14,1,1,1
+Resort Hotel,263,September,1,3,1,0,0,HB,Direct,Corporate,A,Non Refund,Group,25.0,1,4,1
+Resort Hotel,215,December,0,8,2,2,0,BB,Direct,Corporate,F,No Deposit,Group,143.78,1,2,0
+Resort Hotel,18,October,1,6,1,2,0,SC,Corporate,TA/TO,F,No Deposit,Contract,158.62,0,3,0
+City Hotel,34,August,3,2,1,0,1,BB,Direct,Corporate,C,No Deposit,Contract,73.44,1,4,0
+Resort Hotel,189,November,1,4,3,2,0,HB,Groups,TA/TO,E,Refundable,Group,120.67,0,4,0
+City Hotel,224,June,0,1,3,2,0,HB,Direct,TA/TO,C,Refundable,Transient,93.05,0,1,1
+Resort Hotel,61,December,2,1,1,2,0,FB,Online TA,Corporate,B,No Deposit,Transient-Party,119.77,1,4,0
+City Hotel,62,October,0,4,3,0,1,BB,Groups,Corporate,D,No Deposit,Transient,76.76,1,3,0
+Resort Hotel,47,August,3,5,1,0,1,FB,Offline TA/TO,TA/TO,C,No Deposit,Group,65.25,1,5,0
+Resort Hotel,206,November,3,8,1,2,1,SC,Corporate,TA/TO,F,Refundable,Transient,152.34,1,3,0
+City Hotel,2,July,3,2,3,2,0,SC,Online TA,Corporate,C,Refundable,Transient,102.13,1,5,0
+City Hotel,208,September,3,8,1,2,1,SC,Online TA,Corporate,C,Refundable,Contract,195.99,1,5,0
+Resort Hotel,173,April,0,3,3,1,0,BB,Offline TA/TO,TA/TO,D,No Deposit,Transient,107.08,0,5,0
+City Hotel,170,December,0,2,3,0,1,HB,Online TA,Direct,F,Non Refund,Contract,63.33,1,4,1
+Resort Hotel,247,August,1,7,1,2,0,BB,Corporate,Direct,B,No Deposit,Contract,160.21,0,3,0
+City Hotel,190,October,1,7,1,0,1,HB,Offline TA/TO,Direct,G,Refundable,Contract,133.39,0,0,0
+City Hotel,265,June,3,6,3,1,1,FB,Groups,TA/TO,D,Non Refund,Transient-Party,137.71,1,2,1
+Resort Hotel,278,November,2,2,2,2,0,HB,Online TA,TA/TO,E,No Deposit,Transient-Party,158.58,1,2,0
+City Hotel,335,January,2,2,2,1,1,HB,Direct,Corporate,G,Refundable,Group,75.62,0,4,1
+Resort Hotel,291,February,3,4,2,0,0,SC,Online TA,Direct,D,Non Refund,Contract,99.27,1,3,1
+Resort Hotel,188,July,2,5,2,0,0,FB,Groups,Corporate,B,Non Refund,Transient-Party,97.28,1,2,0
+Resort Hotel,179,September,1,9,3,1,0,FB,Groups,TA/TO,F,No Deposit,Transient-Party,46.92,0,0,1
+Resort Hotel,86,October,1,3,2,2,1,HB,Online TA,Direct,A,No Deposit,Transient,93.14,1,4,0
+City Hotel,218,June,2,2,1,1,0,BB,Direct,TA/TO,D,Refundable,Transient-Party,165.14,0,2,0
+Resort Hotel,50,August,0,9,2,2,1,BB,Online TA,Direct,G,No Deposit,Group,115.68,1,0,0
+Resort Hotel,339,July,2,2,3,0,1,HB,Groups,Corporate,C,No Deposit,Contract,44.43,1,1,0
+City Hotel,308,December,2,1,1,2,1,SC,Groups,Corporate,E,Refundable,Transient,34.99,1,5,0
+Resort Hotel,43,August,2,4,2,2,1,HB,Direct,Corporate,D,No Deposit,Contract,179.91,1,0,0
+City Hotel,286,June,2,4,3,1,0,SC,Corporate,TA/TO,B,Non Refund,Contract,100.94,1,2,0
+Resort Hotel,42,December,3,6,2,2,1,BB,Online TA,TA/TO,C,Refundable,Transient-Party,75.87,1,3,0
+City Hotel,263,February,3,8,1,1,0,FB,Direct,Direct,D,Non Refund,Group,92.67,0,0,1
+City Hotel,32,December,2,9,1,1,1,HB,Groups,Corporate,A,Non Refund,Transient-Party,38.52,0,0,1
+City Hotel,178,February,1,3,2,2,0,FB,Direct,Direct,C,No Deposit,Transient,169.04,0,5,1
+Resort Hotel,240,April,0,9,2,2,1,BB,Offline TA/TO,Direct,C,Non Refund,Contract,87.31,1,3,0
+Resort Hotel,266,October,3,6,3,2,1,BB,Groups,Direct,F,Non Refund,Transient-Party,166.53,1,1,1
+City Hotel,152,September,3,1,2,0,1,SC,Offline TA/TO,TA/TO,A,Non Refund,Contract,107.32,0,1,1
+Resort Hotel,336,December,2,9,3,2,0,HB,Offline TA/TO,Direct,F,No Deposit,Transient-Party,169.33,0,2,0
+City Hotel,282,September,3,2,1,0,1,FB,Corporate,Direct,C,No Deposit,Transient-Party,116.55,1,4,0
+Resort Hotel,76,August,3,6,2,1,0,FB,Groups,TA/TO,E,Refundable,Contract,143.4,1,4,1
+City Hotel,244,May,3,8,1,1,0,BB,Online TA,Corporate,D,Refundable,Transient-Party,137.36,0,1,1
+City Hotel,266,January,2,3,2,1,0,SC,Direct,TA/TO,C,Refundable,Contract,133.05,1,4,0
+Resort Hotel,121,February,0,3,1,2,1,BB,Corporate,Corporate,G,No Deposit,Transient,120.66,1,5,0
+Resort Hotel,269,April,0,5,2,2,1,SC,Corporate,Corporate,B,Refundable,Contract,94.52,1,1,0
+City Hotel,327,January,0,8,2,0,1,BB,Online TA,Corporate,A,No Deposit,Contract,191.19,1,0,1
+Resort Hotel,298,July,1,3,1,0,0,FB,Corporate,TA/TO,F,Non Refund,Transient,64.19,1,5,1
+City Hotel,278,October,2,6,1,0,0,FB,Online TA,Corporate,E,No Deposit,Group,105.19,1,3,0
+Resort Hotel,231,December,1,5,2,2,1,SC,Online TA,Corporate,G,Refundable,Transient-Party,105.67,1,4,0
+City Hotel,98,June,0,2,3,1,0,BB,Corporate,Corporate,D,No Deposit,Transient,123.11,1,1,0
+City Hotel,290,November,0,7,1,2,0,FB,Offline TA/TO,TA/TO,A,Refundable,Group,85.67,0,1,0
+Resort Hotel,132,December,3,8,2,2,1,FB,Corporate,Direct,A,No Deposit,Group,119.16,0,1,0
+City Hotel,194,November,3,6,1,2,0,FB,Offline TA/TO,TA/TO,D,Refundable,Transient,97.4,0,1,1
+Resort Hotel,114,June,1,2,3,0,1,BB,Corporate,Corporate,B,Non Refund,Transient,33.81,1,2,0
+City Hotel,114,April,3,2,2,0,1,SC,Groups,Corporate,G,No Deposit,Contract,105.43,0,0,1
+Resort Hotel,57,December,2,4,3,1,1,FB,Corporate,TA/TO,A,No Deposit,Transient-Party,55.47,1,5,0
+Resort Hotel,350,March,3,5,1,1,1,FB,Direct,Direct,G,Refundable,Transient-Party,26.95,0,3,0
+Resort Hotel,53,May,3,5,1,2,1,FB,Direct,TA/TO,B,No Deposit,Contract,111.16,0,5,0
+Resort Hotel,31,January,2,3,2,0,1,SC,Groups,Corporate,A,No Deposit,Transient-Party,126.95,0,3,0
+Resort Hotel,341,October,1,5,2,1,0,FB,Groups,TA/TO,B,Non Refund,Transient,128.7,1,1,1
+City Hotel,202,August,2,3,3,0,0,FB,Corporate,TA/TO,B,No Deposit,Transient-Party,130.52,0,3,0
+Resort Hotel,159,February,1,7,3,0,0,FB,Offline TA/TO,TA/TO,C,No Deposit,Group,25.0,1,0,0
+City Hotel,269,March,1,8,3,0,1,FB,Online TA,Direct,C,Non Refund,Transient-Party,43.75,1,4,0
+Resort Hotel,139,July,2,6,2,0,1,BB,Direct,Direct,D,Refundable,Contract,193.81,1,4,0
+Resort Hotel,46,July,2,1,2,1,0,HB,Online TA,Corporate,D,Refundable,Contract,57.88,0,0,1
+City Hotel,266,October,2,9,2,1,1,BB,Offline TA/TO,Direct,A,Refundable,Group,132.49,1,3,0
+City Hotel,64,April,1,1,1,1,0,BB,Groups,Corporate,A,No Deposit,Transient,74.09,1,3,0
+Resort Hotel,201,December,1,9,2,1,1,BB,Groups,Direct,B,Non Refund,Contract,108.59,0,1,1
+Resort Hotel,346,June,0,1,2,2,1,FB,Direct,TA/TO,B,No Deposit,Transient,76.5,0,0,1
+City Hotel,341,October,2,5,1,2,1,SC,Corporate,TA/TO,A,Refundable,Group,130.27,1,4,0
+City Hotel,131,March,2,1,1,1,0,HB,Online TA,Corporate,C,Non Refund,Contract,111.15,1,1,1
+City Hotel,284,January,3,1,2,1,0,SC,Direct,Corporate,D,No Deposit,Group,84.83,0,3,1
+Resort Hotel,223,January,2,7,2,2,1,FB,Online TA,TA/TO,C,Refundable,Transient-Party,57.74,0,1,1
+Resort Hotel,174,May,1,7,3,2,1,SC,Direct,TA/TO,C,No Deposit,Transient-Party,117.05,0,3,1
+City Hotel,51,December,0,2,2,0,1,BB,Direct,Corporate,D,No Deposit,Transient-Party,50.43,1,0,0
+City Hotel,137,January,0,9,3,2,0,HB,Direct,TA/TO,D,Refundable,Transient,124.24,0,2,0
+Resort Hotel,237,May,1,3,2,0,0,SC,Corporate,Direct,C,Non Refund,Transient-Party,223.19,0,3,1
+Resort Hotel,360,February,1,3,1,1,0,HB,Offline TA/TO,TA/TO,B,Refundable,Transient-Party,165.76,0,2,0
+Resort Hotel,1,December,1,3,1,1,1,SC,Direct,Direct,C,Non Refund,Group,137.33,0,3,0
+City Hotel,261,September,1,5,3,1,0,FB,Groups,TA/TO,A,Refundable,Transient-Party,101.15,0,1,1
+Resort Hotel,308,October,3,2,2,0,0,BB,Corporate,TA/TO,D,Non Refund,Group,25.0,0,2,0
+Resort Hotel,347,September,0,4,1,2,0,SC,Direct,Direct,G,No Deposit,Group,45.5,1,4,0
+Resort Hotel,154,August,1,2,2,0,1,BB,Corporate,Direct,C,No Deposit,Transient-Party,162.73,1,2,0
+City Hotel,43,October,0,1,3,0,1,SC,Offline TA/TO,Corporate,A,Refundable,Contract,69.46,0,0,0
+Resort Hotel,98,January,1,4,2,2,1,HB,Direct,TA/TO,E,No Deposit,Transient,73.53,0,5,0
+Resort Hotel,310,November,2,7,1,2,0,SC,Direct,Direct,A,Non Refund,Contract,97.55,0,4,0
+Resort Hotel,320,September,0,7,1,0,0,FB,Groups,Corporate,B,No Deposit,Group,57.21,1,4,0
+Resort Hotel,232,September,1,4,3,2,0,SC,Online TA,Corporate,B,No Deposit,Transient,49.8,0,4,1
+City Hotel,44,May,0,3,3,2,0,BB,Corporate,Corporate,G,Non Refund,Contract,102.73,0,4,0
+Resort Hotel,44,October,3,8,3,0,1,FB,Offline TA/TO,Corporate,G,No Deposit,Transient-Party,64.88,1,4,0
+Resort Hotel,174,May,2,7,3,1,1,BB,Groups,Corporate,D,Non Refund,Transient,71.65,0,3,1
+City Hotel,214,January,0,8,1,1,1,SC,Corporate,TA/TO,E,Refundable,Group,69.85,0,0,1
+Resort Hotel,11,November,0,9,1,0,0,HB,Online TA,Direct,E,No Deposit,Transient-Party,128.51,0,3,1
+City Hotel,250,March,0,8,1,0,0,SC,Direct,Corporate,E,No Deposit,Transient,94.55,0,1,1
+City Hotel,198,February,1,9,1,0,1,SC,Corporate,Direct,D,No Deposit,Transient,96.96,1,4,0
+Resort Hotel,4,August,3,4,3,0,0,FB,Online TA,Direct,G,Refundable,Transient-Party,131.86,1,2,0
+City Hotel,34,March,2,4,3,1,0,BB,Direct,Corporate,F,Non Refund,Group,98.61,0,5,0
+Resort Hotel,165,November,3,3,1,1,0,SC,Groups,Corporate,A,Non Refund,Group,92.48,0,3,1
+City Hotel,263,June,1,3,3,0,0,FB,Groups,TA/TO,C,No Deposit,Group,126.17,0,3,1
+Resort Hotel,301,January,1,7,2,0,1,BB,Corporate,Corporate,G,Refundable,Transient,135.07,1,5,0
+City Hotel,157,December,1,7,1,0,1,SC,Corporate,Corporate,C,No Deposit,Transient-Party,98.38,0,2,0
+City Hotel,107,July,0,8,3,2,0,SC,Direct,Corporate,B,Refundable,Transient,108.63,0,2,0
+City Hotel,353,April,3,2,3,0,1,FB,Online TA,Direct,G,No Deposit,Transient,69.82,1,2,0
+Resort Hotel,167,September,0,5,2,2,0,SC,Direct,TA/TO,E,Refundable,Transient-Party,66.27,0,5,0
+Resort Hotel,115,July,1,2,3,1,0,BB,Corporate,Direct,D,No Deposit,Contract,139.61,0,4,0
+Resort Hotel,161,January,2,9,2,2,0,BB,Online TA,Corporate,C,No Deposit,Transient-Party,125.02,0,0,1
+Resort Hotel,4,October,0,3,3,1,1,FB,Offline TA/TO,Direct,A,Non Refund,Group,125.49,1,2,0
+City Hotel,110,May,1,2,2,0,1,HB,Online TA,Corporate,C,No Deposit,Transient,117.64,1,2,0
+Resort Hotel,188,September,1,6,3,1,1,BB,Corporate,Direct,D,No Deposit,Transient-Party,107.08,1,3,0
+City Hotel,335,November,1,8,1,0,0,BB,Offline TA/TO,TA/TO,G,Non Refund,Group,136.34,0,0,0
+City Hotel,269,August,0,9,1,0,0,HB,Offline TA/TO,Direct,C,No Deposit,Contract,147.08,1,4,0
+Resort Hotel,285,September,0,1,3,0,1,SC,Offline TA/TO,Corporate,B,Non Refund,Transient-Party,146.01,1,4,1
+Resort Hotel,198,April,0,3,1,0,0,HB,Online TA,TA/TO,C,Refundable,Contract,100.46,0,1,1
+City Hotel,40,March,1,2,1,0,0,SC,Groups,Corporate,G,No Deposit,Group,167.41,0,0,0
+Resort Hotel,142,May,0,3,3,0,1,SC,Corporate,Direct,D,Non Refund,Transient,115.28,0,3,0
+Resort Hotel,363,November,3,5,1,2,1,HB,Groups,TA/TO,C,No Deposit,Group,133.46,1,1,0
+City Hotel,16,July,0,3,2,1,0,HB,Corporate,Corporate,E,Non Refund,Group,117.69,0,5,0
+City Hotel,320,May,2,1,1,1,0,SC,Corporate,Corporate,E,No Deposit,Group,116.12,0,4,0
+Resort Hotel,249,October,2,5,1,2,1,FB,Online TA,Direct,C,No Deposit,Contract,71.89,1,5,0
+Resort Hotel,103,November,1,1,3,0,0,BB,Online TA,TA/TO,G,No Deposit,Transient-Party,136.56,0,3,0
+Resort Hotel,283,November,3,3,1,1,0,SC,Offline TA/TO,TA/TO,E,Refundable,Contract,233.04,1,5,0
+City Hotel,305,April,0,1,1,2,0,FB,Corporate,TA/TO,A,No Deposit,Contract,88.13,0,0,1
+City Hotel,15,September,0,1,3,1,0,SC,Groups,TA/TO,C,Refundable,Group,108.19,0,1,1
+City Hotel,38,August,1,4,3,1,1,FB,Corporate,Direct,G,Refundable,Transient-Party,84.92,1,0,0
+City Hotel,242,June,0,8,1,0,1,SC,Online TA,Corporate,C,Non Refund,Transient-Party,83.04,1,4,0
+City Hotel,364,May,1,7,3,0,1,BB,Groups,Direct,D,No Deposit,Transient,174.5,0,3,0
+Resort Hotel,8,February,1,1,2,0,0,HB,Online TA,Direct,E,Refundable,Group,74.72,1,1,0
+Resort Hotel,242,April,3,1,3,0,0,FB,Offline TA/TO,Corporate,E,Refundable,Transient-Party,83.67,1,1,0
+City Hotel,49,July,1,4,1,2,1,FB,Groups,Corporate,G,No Deposit,Group,33.56,0,3,0
+City Hotel,237,November,3,6,3,1,0,FB,Groups,TA/TO,B,Refundable,Transient,70.91,1,1,0
+City Hotel,227,November,3,7,2,1,1,SC,Online TA,Corporate,D,Refundable,Transient-Party,28.12,0,3,1
+Resort Hotel,33,March,3,8,3,2,1,FB,Online TA,TA/TO,D,No Deposit,Transient-Party,133.43,1,3,0
+Resort Hotel,248,September,0,4,2,0,0,SC,Direct,TA/TO,B,No Deposit,Transient-Party,230.99,0,1,1
+Resort Hotel,327,February,3,2,3,0,1,FB,Online TA,Direct,E,Refundable,Transient,88.5,0,1,1
+Resort Hotel,315,September,2,1,2,1,1,BB,Groups,Direct,A,No Deposit,Contract,30.0,1,2,1
+City Hotel,10,May,3,2,1,2,0,SC,Online TA,TA/TO,D,Non Refund,Contract,145.5,1,3,1
+City Hotel,89,June,1,1,3,1,1,BB,Corporate,TA/TO,C,No Deposit,Transient-Party,72.29,0,1,0
+Resort Hotel,87,September,3,8,3,2,0,FB,Direct,Corporate,B,Refundable,Transient,163.47,1,2,0
+Resort Hotel,165,June,2,3,1,0,1,SC,Corporate,TA/TO,F,No Deposit,Contract,92.31,0,3,0
+City Hotel,52,October,0,8,2,2,1,SC,Corporate,Corporate,B,No Deposit,Transient-Party,76.57,1,1,0
+Resort Hotel,311,July,1,5,2,0,0,SC,Groups,TA/TO,B,No Deposit,Transient,96.99,1,3,0
+City Hotel,283,December,0,5,2,0,1,FB,Online TA,Direct,F,No Deposit,Group,139.1,1,0,1
+City Hotel,295,August,3,5,3,1,0,SC,Direct,Corporate,G,Non Refund,Transient-Party,94.77,1,0,1
+Resort Hotel,72,April,1,8,3,0,1,FB,Direct,TA/TO,A,No Deposit,Transient,82.65,1,1,0
+Resort Hotel,5,October,0,1,1,2,1,HB,Groups,TA/TO,B,Refundable,Transient,96.05,1,1,1
+City Hotel,332,May,2,1,3,2,1,HB,Groups,TA/TO,E,Non Refund,Group,47.77,1,0,0
+City Hotel,105,July,1,4,2,1,1,BB,Offline TA/TO,Direct,F,No Deposit,Contract,122.87,0,5,0
+Resort Hotel,239,February,0,4,3,0,0,FB,Direct,TA/TO,G,Refundable,Group,25.0,1,1,0
+City Hotel,331,February,3,5,3,0,1,FB,Direct,TA/TO,D,Non Refund,Contract,85.01,1,4,0
+City Hotel,13,July,3,7,2,1,0,FB,Direct,TA/TO,A,Refundable,Contract,139.17,0,5,0
+City Hotel,1,March,2,6,2,1,1,FB,Offline TA/TO,Direct,G,No Deposit,Contract,118.64,1,4,0
+Resort Hotel,1,December,2,3,2,2,0,HB,Offline TA/TO,TA/TO,B,Refundable,Transient-Party,131.56,1,4,0
+City Hotel,57,November,1,3,3,1,1,BB,Groups,TA/TO,A,Non Refund,Transient,102.07,0,0,1
+City Hotel,18,September,2,7,2,0,0,BB,Direct,TA/TO,E,Refundable,Contract,157.64,0,2,0
+Resort Hotel,299,September,2,2,1,0,1,SC,Direct,Direct,E,Non Refund,Contract,146.61,0,4,1
+Resort Hotel,221,August,0,5,2,2,0,FB,Groups,TA/TO,A,Refundable,Transient,125.08,1,3,0
+City Hotel,357,January,0,5,1,0,1,HB,Groups,Direct,B,Non Refund,Contract,146.74,1,0,1
+Resort Hotel,292,May,1,7,2,2,0,HB,Offline TA/TO,TA/TO,E,No Deposit,Transient-Party,138.77,1,3,0
+Resort Hotel,351,June,1,7,1,0,0,HB,Direct,Direct,B,No Deposit,Transient-Party,85.22,1,4,0
+Resort Hotel,87,November,0,5,1,2,0,FB,Direct,TA/TO,E,Refundable,Transient,44.52,0,4,0
+City Hotel,105,March,0,3,3,2,0,FB,Direct,Corporate,C,Refundable,Group,123.92,1,2,0
+City Hotel,310,June,3,4,1,1,1,SC,Offline TA/TO,Corporate,E,Non Refund,Group,129.57,0,1,1
+Resort Hotel,89,May,1,4,2,0,0,SC,Groups,Corporate,D,Refundable,Transient-Party,154.07,0,1,1
+City Hotel,20,February,2,2,3,2,0,FB,Offline TA/TO,Corporate,C,No Deposit,Group,62.87,0,1,1
+Resort Hotel,244,February,2,6,3,0,0,HB,Corporate,Direct,C,No Deposit,Contract,64.21,1,2,0
+City Hotel,292,May,2,2,2,1,0,SC,Offline TA/TO,TA/TO,E,Non Refund,Group,125.7,0,1,1
+City Hotel,353,January,2,6,1,2,1,BB,Direct,TA/TO,D,Non Refund,Transient-Party,101.8,0,2,1
+City Hotel,338,January,1,7,3,2,1,SC,Groups,Corporate,E,Refundable,Transient-Party,25.0,0,0,1
+Resort Hotel,43,May,3,9,3,0,0,FB,Groups,TA/TO,E,Refundable,Transient,121.88,0,1,0
+City Hotel,281,March,1,2,2,2,1,SC,Offline TA/TO,Corporate,B,No Deposit,Transient-Party,25.0,1,1,0
+Resort Hotel,308,July,3,7,1,0,1,HB,Groups,Direct,G,Refundable,Group,62.46,1,0,0
+City Hotel,254,January,1,1,1,2,1,SC,Online TA,Direct,D,Non Refund,Group,165.83,1,5,0
+Resort Hotel,299,April,0,4,1,1,1,BB,Online TA,Direct,F,Refundable,Contract,187.12,1,4,1
+Resort Hotel,305,June,3,2,1,0,1,BB,Corporate,TA/TO,G,No Deposit,Transient,50.3,1,5,0
+Resort Hotel,162,December,0,2,3,1,0,SC,Groups,TA/TO,G,No Deposit,Transient-Party,90.18,1,3,0
+City Hotel,14,August,3,2,1,0,1,HB,Offline TA/TO,Direct,E,No Deposit,Transient,106.92,0,0,0
+Resort Hotel,166,November,0,1,1,2,0,HB,Direct,Corporate,F,Refundable,Transient,185.16,1,5,0
+City Hotel,73,May,0,8,3,0,0,BB,Groups,Corporate,D,No Deposit,Transient-Party,82.82,1,2,0
+Resort Hotel,41,June,2,1,3,0,1,BB,Direct,TA/TO,F,Refundable,Group,83.54,1,4,0
+Resort Hotel,45,June,3,4,1,1,0,SC,Online TA,Direct,C,Refundable,Contract,174.69,0,2,0
+City Hotel,254,November,1,7,2,2,1,FB,Direct,Corporate,E,No Deposit,Contract,88.13,0,2,0
+Resort Hotel,184,December,0,9,2,1,1,HB,Offline TA/TO,Corporate,A,Refundable,Contract,137.5,1,2,0
+City Hotel,197,December,0,8,2,1,1,FB,Online TA,Direct,G,No Deposit,Contract,38.53,1,1,1
+City Hotel,271,October,3,2,3,1,0,FB,Online TA,Direct,B,No Deposit,Transient,97.29,0,3,0
+Resort Hotel,200,July,2,9,3,2,0,BB,Offline TA/TO,TA/TO,E,Non Refund,Transient-Party,30.32,1,4,0
+Resort Hotel,229,July,0,6,3,1,0,SC,Offline TA/TO,TA/TO,A,No Deposit,Transient-Party,57.51,0,0,0
+Resort Hotel,31,December,1,2,1,2,1,SC,Corporate,Direct,B,No Deposit,Contract,142.76,1,0,0
+City Hotel,310,April,1,5,1,2,0,BB,Groups,Corporate,G,No Deposit,Contract,102.75,0,5,1
+City Hotel,163,May,0,9,2,2,1,FB,Online TA,TA/TO,F,Non Refund,Group,90.64,0,3,1
+Resort Hotel,56,November,3,4,1,2,0,HB,Direct,TA/TO,B,No Deposit,Transient,71.31,1,5,0
+Resort Hotel,296,May,2,2,2,2,0,FB,Direct,Direct,A,No Deposit,Transient,95.07,1,3,0
+Resort Hotel,268,March,0,8,1,0,0,HB,Corporate,Corporate,F,Non Refund,Transient,118.55,0,3,1
+Resort Hotel,19,July,2,9,3,2,0,FB,Offline TA/TO,Direct,G,Non Refund,Group,149.23,0,5,1
+City Hotel,70,April,1,9,1,2,0,BB,Online TA,Corporate,B,Refundable,Contract,25.0,1,3,0
+City Hotel,5,November,0,9,1,0,0,FB,Corporate,TA/TO,E,No Deposit,Transient,67.57,0,1,0
+Resort Hotel,98,November,1,8,1,2,1,HB,Online TA,Corporate,B,Non Refund,Group,112.16,1,3,0
+City Hotel,36,April,0,5,1,0,1,BB,Groups,Direct,F,Refundable,Transient,100.55,1,1,0
+Resort Hotel,259,July,0,2,2,1,1,SC,Online TA,Direct,C,Non Refund,Contract,123.15,1,2,1
+Resort Hotel,190,December,3,6,2,2,0,BB,Direct,Corporate,A,No Deposit,Transient,117.04,0,4,1
+City Hotel,357,September,2,2,3,0,0,BB,Direct,Corporate,C,Non Refund,Transient-Party,91.28,0,0,0
+City Hotel,273,March,0,5,1,1,1,HB,Online TA,TA/TO,D,Non Refund,Transient-Party,81.29,1,4,0
+City Hotel,223,August,3,6,2,2,1,HB,Online TA,Direct,F,No Deposit,Group,93.95,0,3,0
+Resort Hotel,185,August,2,9,2,1,1,FB,Groups,Corporate,A,Non Refund,Contract,156.69,1,1,0
+Resort Hotel,19,August,3,3,2,2,0,FB,Online TA,TA/TO,G,No Deposit,Contract,72.06,0,0,1
+Resort Hotel,25,January,2,3,3,0,0,BB,Offline TA/TO,Corporate,E,Non Refund,Group,102.17,1,4,0
+Resort Hotel,224,April,1,7,1,2,1,HB,Online TA,Corporate,G,Refundable,Group,113.25,0,4,1
+City Hotel,1,November,2,1,2,2,1,FB,Corporate,Corporate,G,Non Refund,Transient,175.22,1,4,0
+City Hotel,15,March,2,6,3,2,1,BB,Offline TA/TO,Corporate,B,Refundable,Transient-Party,91.49,1,2,0
+Resort Hotel,79,April,2,7,3,0,1,FB,Offline TA/TO,Corporate,A,No Deposit,Group,148.15,0,3,0
+City Hotel,322,April,0,5,2,2,0,SC,Offline TA/TO,TA/TO,F,Refundable,Transient-Party,160.44,0,2,0
+Resort Hotel,167,March,1,4,2,1,1,FB,Direct,Direct,B,Refundable,Transient-Party,102.13,0,2,0
+City Hotel,258,February,0,8,3,1,1,SC,Offline TA/TO,TA/TO,B,Refundable,Transient,95.52,0,1,0
+Resort Hotel,150,May,1,4,2,1,1,FB,Corporate,Corporate,D,Refundable,Transient,90.19,0,1,0
+Resort Hotel,63,November,0,7,3,1,1,BB,Offline TA/TO,Corporate,G,Non Refund,Transient,93.49,0,5,0
+City Hotel,135,January,0,5,1,1,0,FB,Offline TA/TO,TA/TO,F,Non Refund,Transient,143.44,1,3,0
+Resort Hotel,33,April,3,1,2,1,1,FB,Offline TA/TO,Corporate,D,Refundable,Group,115.4,1,1,0
+Resort Hotel,281,January,0,5,1,0,0,BB,Groups,Direct,B,Refundable,Transient-Party,115.59,0,5,1
+Resort Hotel,66,July,3,1,1,2,1,HB,Online TA,TA/TO,C,Non Refund,Group,54.36,0,0,1
+Resort Hotel,137,April,0,9,2,0,0,FB,Direct,TA/TO,E,No Deposit,Contract,61.46,0,3,0
+Resort Hotel,357,October,3,6,1,0,1,HB,Offline TA/TO,Corporate,B,No Deposit,Group,201.46,1,0,0
+Resort Hotel,216,August,1,4,2,1,1,FB,Offline TA/TO,Direct,D,No Deposit,Transient,97.0,0,2,0
+City Hotel,167,October,2,5,2,1,0,FB,Direct,Direct,A,No Deposit,Group,70.14,0,3,0
+City Hotel,198,August,1,6,2,1,0,FB,Direct,TA/TO,C,No Deposit,Transient,169.4,0,5,1
+Resort Hotel,286,June,1,3,3,2,1,BB,Corporate,Direct,B,No Deposit,Transient,117.68,1,5,0
+Resort Hotel,92,November,1,3,3,0,0,HB,Groups,TA/TO,E,Refundable,Transient,131.02,0,5,0
+City Hotel,232,June,2,4,2,0,1,BB,Online TA,TA/TO,G,No Deposit,Group,98.79,1,1,1
+City Hotel,318,December,1,3,1,1,1,HB,Groups,Corporate,B,Non Refund,Contract,90.66,0,0,1
+City Hotel,208,December,2,7,3,2,1,SC,Groups,Corporate,F,Non Refund,Contract,97.37,0,5,1
+City Hotel,162,August,3,1,1,1,0,SC,Online TA,Direct,E,No Deposit,Contract,42.78,0,5,0
+City Hotel,52,September,1,8,2,1,0,FB,Offline TA/TO,Direct,G,Refundable,Group,101.04,0,1,1
+Resort Hotel,90,April,1,4,2,1,1,FB,Corporate,Direct,G,Refundable,Contract,118.32,1,0,0
+Resort Hotel,345,October,0,6,1,2,1,SC,Direct,Direct,A,Refundable,Transient,188.27,0,3,1
+City Hotel,197,September,1,2,2,1,1,FB,Corporate,Corporate,F,Refundable,Contract,108.87,0,0,1
+City Hotel,109,November,0,4,1,2,0,FB,Online TA,Direct,E,Non Refund,Contract,25.0,0,0,1
+Resort Hotel,152,April,0,7,1,2,1,SC,Direct,Direct,A,Refundable,Transient-Party,100.77,1,5,0
+City Hotel,210,October,3,3,2,0,1,SC,Corporate,Corporate,B,No Deposit,Group,228.28,0,2,1
+Resort Hotel,196,June,0,2,1,0,1,SC,Direct,Corporate,G,Refundable,Transient,143.99,1,0,0
+City Hotel,255,March,1,5,3,2,0,BB,Offline TA/TO,Direct,D,Refundable,Group,68.51,1,3,1
+City Hotel,93,March,3,2,1,0,1,SC,Groups,Direct,C,No Deposit,Transient,131.6,1,2,0
+Resort Hotel,236,July,3,3,2,1,1,BB,Groups,TA/TO,C,Non Refund,Transient-Party,71.61,1,3,0
+Resort Hotel,161,April,0,5,3,0,0,HB,Corporate,TA/TO,F,Non Refund,Contract,44.08,1,5,0
+Resort Hotel,343,February,0,6,1,1,1,SC,Online TA,Corporate,B,No Deposit,Contract,89.32,0,1,0
+City Hotel,57,June,1,6,3,0,1,HB,Groups,TA/TO,B,Refundable,Contract,109.12,1,3,0
+City Hotel,54,August,2,7,3,1,0,SC,Online TA,Direct,E,No Deposit,Contract,25.0,1,4,0
+Resort Hotel,168,April,3,8,3,2,1,FB,Corporate,TA/TO,G,No Deposit,Group,53.29,0,2,0
+Resort Hotel,185,December,0,1,1,2,1,FB,Corporate,TA/TO,B,No Deposit,Group,105.47,0,5,0
+City Hotel,252,October,0,4,3,2,1,FB,Offline TA/TO,TA/TO,B,Refundable,Group,86.63,1,2,0
+Resort Hotel,147,July,1,1,3,0,0,FB,Online TA,TA/TO,D,No Deposit,Contract,122.77,1,2,0
+Resort Hotel,333,December,3,1,3,1,1,HB,Groups,Corporate,B,Non Refund,Transient-Party,50.34,1,5,1
+Resort Hotel,173,June,0,2,1,0,1,FB,Groups,Corporate,E,Refundable,Contract,137.14,0,3,0
+City Hotel,47,February,1,6,3,2,0,HB,Direct,Direct,B,No Deposit,Group,51.73,0,5,0
+City Hotel,43,January,0,9,1,2,1,FB,Offline TA/TO,TA/TO,A,Refundable,Transient-Party,178.92,1,4,0
+Resort Hotel,355,December,0,7,2,0,0,FB,Corporate,Corporate,B,No Deposit,Contract,27.79,0,4,0
+City Hotel,48,December,3,6,2,1,0,BB,Online TA,TA/TO,G,Refundable,Contract,55.84,1,1,1
+City Hotel,345,September,0,8,2,1,1,HB,Corporate,TA/TO,G,No Deposit,Contract,123.78,1,2,0
+Resort Hotel,101,February,1,2,2,1,0,SC,Corporate,Direct,D,No Deposit,Transient-Party,179.89,0,5,0
+City Hotel,34,April,3,8,1,1,0,SC,Corporate,Direct,C,Refundable,Transient-Party,119.18,1,3,0
+City Hotel,111,January,2,9,2,0,0,FB,Direct,Corporate,F,Refundable,Contract,130.33,0,1,1
+Resort Hotel,224,January,0,1,3,1,1,FB,Offline TA/TO,Corporate,B,Refundable,Group,105.79,0,1,1
+Resort Hotel,156,March,1,5,2,1,0,HB,Direct,Corporate,E,Refundable,Group,58.81,0,4,1
+City Hotel,286,July,3,8,1,2,1,HB,Corporate,Direct,E,Non Refund,Contract,82.94,1,1,1
+City Hotel,223,January,1,5,3,2,1,BB,Direct,Direct,E,No Deposit,Group,50.46,1,0,1
+Resort Hotel,146,December,2,8,1,2,1,HB,Direct,Direct,B,No Deposit,Transient,47.46,0,4,0
+City Hotel,231,June,2,9,2,0,1,BB,Corporate,TA/TO,F,Non Refund,Group,123.08,1,1,1
+City Hotel,354,April,2,5,2,2,0,BB,Groups,TA/TO,E,Non Refund,Contract,54.46,1,4,1
+Resort Hotel,150,July,0,1,2,1,0,HB,Groups,Corporate,G,Non Refund,Transient-Party,119.38,1,3,0
+City Hotel,56,October,3,4,3,1,1,BB,Corporate,Corporate,B,No Deposit,Contract,46.42,1,5,0
+Resort Hotel,149,April,3,2,2,2,1,FB,Online TA,Direct,E,Non Refund,Contract,118.34,1,3,1
+City Hotel,306,January,0,5,3,2,1,HB,Groups,Corporate,F,No Deposit,Contract,83.01,1,5,0
+Resort Hotel,79,January,3,6,1,0,0,HB,Corporate,Direct,B,No Deposit,Transient-Party,168.3,1,5,0
+Resort Hotel,346,November,3,5,3,1,0,FB,Groups,Direct,F,No Deposit,Transient,119.57,0,1,1
+City Hotel,214,February,2,2,2,2,1,BB,Direct,TA/TO,A,Non Refund,Group,160.61,0,5,1
+Resort Hotel,219,August,1,3,1,1,1,SC,Corporate,Direct,F,Non Refund,Group,71.0,0,4,1
+City Hotel,115,May,1,7,1,0,0,SC,Corporate,TA/TO,E,No Deposit,Transient-Party,107.53,1,0,0
+Resort Hotel,335,October,3,1,3,1,1,SC,Direct,TA/TO,B,Non Refund,Transient-Party,60.85,1,0,0
+City Hotel,13,January,0,2,2,2,1,HB,Groups,Direct,A,No Deposit,Transient-Party,86.39,1,1,0
+City Hotel,109,November,3,9,2,0,0,FB,Groups,TA/TO,F,No Deposit,Transient,93.21,0,0,0
+City Hotel,152,September,3,1,1,2,1,SC,Corporate,TA/TO,B,No Deposit,Transient-Party,72.34,0,2,1
+Resort Hotel,174,June,2,4,2,2,0,FB,Groups,Corporate,D,Non Refund,Transient,50.3,0,5,1
+Resort Hotel,173,March,1,2,3,2,0,BB,Offline TA/TO,Direct,A,Refundable,Transient-Party,41.39,1,2,0
+City Hotel,53,December,2,1,1,0,0,SC,Groups,Direct,G,No Deposit,Contract,25.0,0,0,1
+City Hotel,82,April,0,4,2,0,1,FB,Groups,TA/TO,D,No Deposit,Transient-Party,57.46,0,2,0
+City Hotel,34,June,3,5,2,1,1,SC,Online TA,Direct,G,No Deposit,Group,133.24,1,1,0
+Resort Hotel,208,May,1,2,3,1,1,FB,Direct,Corporate,B,Non Refund,Transient,33.07,0,5,1
+City Hotel,128,March,0,1,1,1,1,SC,Groups,Direct,B,Refundable,Transient-Party,43.43,1,0,0
+Resort Hotel,206,May,3,2,2,2,0,HB,Offline TA/TO,TA/TO,E,No Deposit,Contract,185.59,1,4,1
+Resort Hotel,215,February,2,6,3,2,0,FB,Groups,Corporate,E,Non Refund,Contract,76.36,0,2,1
+City Hotel,256,January,2,8,1,0,0,FB,Groups,Direct,F,Refundable,Transient-Party,119.45,0,0,0
+Resort Hotel,199,April,0,2,3,2,1,SC,Direct,Direct,G,Refundable,Group,133.9,0,4,0
+City Hotel,236,February,3,3,3,0,1,BB,Online TA,Corporate,F,Non Refund,Transient,134.81,0,2,1
+Resort Hotel,214,May,2,4,3,1,1,FB,Direct,TA/TO,A,Refundable,Group,36.5,0,4,0
+Resort Hotel,238,November,3,4,2,0,0,FB,Direct,Direct,C,Refundable,Group,94.6,0,3,1
+Resort Hotel,225,February,3,3,3,1,0,HB,Groups,Direct,G,Refundable,Transient-Party,32.18,0,4,1
+City Hotel,115,January,0,1,3,2,0,FB,Groups,Corporate,D,No Deposit,Transient-Party,215.08,1,2,0
+City Hotel,89,February,0,5,3,1,0,HB,Groups,Corporate,G,No Deposit,Contract,33.23,0,0,1
+City Hotel,287,July,3,4,2,2,0,FB,Groups,TA/TO,D,No Deposit,Transient,57.85,1,0,0
+City Hotel,125,April,2,4,2,0,1,BB,Offline TA/TO,TA/TO,A,Refundable,Transient-Party,58.17,1,2,0
+City Hotel,200,June,1,3,2,1,1,BB,Online TA,Corporate,D,Non Refund,Group,37.65,0,2,1
+City Hotel,71,January,1,9,1,1,0,HB,Groups,Direct,F,No Deposit,Transient,165.87,1,4,0
+City Hotel,157,April,2,6,3,2,0,FB,Online TA,Direct,E,Non Refund,Transient-Party,214.01,0,2,1
+Resort Hotel,193,May,3,4,3,2,1,FB,Offline TA/TO,Corporate,A,No Deposit,Transient-Party,83.59,1,5,1
+Resort Hotel,228,June,0,2,2,1,0,HB,Corporate,Direct,B,Refundable,Group,45.58,0,1,1
+Resort Hotel,192,July,2,8,1,0,0,FB,Offline TA/TO,Corporate,F,Non Refund,Contract,25.0,1,2,0
+Resort Hotel,131,October,3,8,2,1,1,FB,Groups,TA/TO,G,Refundable,Contract,94.02,1,4,0
+City Hotel,351,June,1,1,2,0,1,BB,Offline TA/TO,Corporate,F,No Deposit,Contract,90.76,1,0,0
+Resort Hotel,187,November,1,9,2,1,1,FB,Online TA,Direct,A,Non Refund,Group,75.69,0,1,1
